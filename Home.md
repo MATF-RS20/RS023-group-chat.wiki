@@ -2,12 +2,12 @@ GROUP CHAT :)
 
 REP1:
 
--napravljen server i klijent, klijent tek u pocetnoj fazi(za sada sluzi za proveru komunikacije izmedju servera->klijenta)
--koriscene biblioteke QTcpServer QTcpSocket...
--povezani server i klijent,povezivanje ostvareno preko socketa, koriscenjem signal-a i slot-ova
--povezivanjem na server klijent se javlja svim ostalim klijentima da je povezan(server->broadcastAll)
--kada se diskonektuje, takodje server obavestava sve klijente da je trenutni diskonektovan
--za sada nema gui-a sve radi u terminalu
+- napravljen server i klijent, klijent tek u pocetnoj fazi(za sada sluzi za proveru komunikacije izmedju servera->klijenta)
+- koriscene biblioteke QTcpServer QTcpSocket...
+- povezani server i klijent,povezivanje ostvareno preko socketa, koriscenjem signal-a i slot-ova
+- povezivanjem na server klijent se javlja svim ostalim klijentima da je povezan(server->broadcastAll)
+- kada se diskonektuje, takodje server obavestava sve klijente da je trenutni diskonektovan
+- za sada nema gui-a sve radi u terminalu
 
 
 
@@ -29,5 +29,5 @@ TERMINAL NA SERVERU KADA SE KLIJENT DISKONEKTUJE:
 
 
 PLAN ZA REP2:
--omoguciti neku vrstu logovanja na server koriscenjem gui-a na strani klijenta...(mozda nickname,password,host,port)
--pravljenje gui-a za chat na strani klijenta(text-box gde moze da pise, dugmici za slanje,text-box gde mu stizu poruke u groupChat-u...)
+- omoguciti neku vrstu logovanja na server koriscenjem gui-a na strani klijenta...(mozda nickname,password,host,port)
+- pravljenje gui-a za chat na strani klijenta(text-box gde moze da pise, dugmici za slanje,text-box gde mu stizu poruke u groupChat-u...)
