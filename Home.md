@@ -3,7 +3,7 @@ GROUP CHAT :)
 REP1:
 
 -napravljen server i klijent, klijent tek u pocetnoj fazi(za sada sluzi za proveru komunikacije izmedju servera->klijenta)
--koriscene biblioteke <QTcpServer> <QTcpSocket>...
+-koriscene biblioteke QTcpServer QTcpSocket...
 -povezani server i klijent,povezivanje ostvareno preko socketa, koriscenjem signal-a i slot-ova
 -povezivanjem na server klijent se javlja svim ostalim klijentima da je povezan(server->broadcastAll)
 -kada se diskonektuje, takodje server obavestava sve klijente da je trenutni diskonektovan
