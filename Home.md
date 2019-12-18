@@ -13,19 +13,19 @@ REP1:
 
 SERVER POKRENUT:
 
-![slika1](https://github.com/milosmikovic/RS-GroupChat/blob/master/images/1.png)
+![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/1.png)
 
 PRVOM KLIJENTU STIZE PORUKA DA SU OSTALA 2 POVEZANA PORUKOM "CAO SIMA!":
-![slika2](https://github.com/milosmikovic/RS-GroupChat/blob/master/images/2.png)
+![slika2](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/2.png)
 
 PRIKAZ TERMINALA NA SERVERSKOJ STRANI(ready read poruka predstavlja to da je server uhvatio signal klijenta za pisanje):
-![slika3](https://github.com/milosmikovic/RS-GroupChat/blob/master/images/3.png)
+![slika3](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/3.png)
 
 PRVI KLIJENT OBAVESTEN DA SU OSTALA 2 DISKONEKTOVANA:
-![slika4](https://github.com/milosmikovic/RS-GroupChat/blob/master/images/4.png)
+![slika4](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/4.png)
 
 TERMINAL NA SERVERU KADA SE KLIJENT DISKONEKTUJE:
-![slika5](https://github.com/milosmikovic/RS-GroupChat/blob/master/images/5.png)
+![slika5](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/5.png)
 
 
 PLAN ZA REP2:
