@@ -9,7 +9,7 @@ KLIJENT POKRENUT:
 Prikaz gui-a za povezivanje sa serverom nakon pokretanja klijenta
 ![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/7.png)
 
-Prikaz gui-a za chat na strani klijenta
+Prikaz gui-a za chat
 ![slika2](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/6.png)
 
 POTREBNO JE DODATI:
