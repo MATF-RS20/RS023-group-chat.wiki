@@ -16,3 +16,15 @@ POTREBNO JE DODATI:
 
 -Funkcionalnosti gui-a 
 
+
+DODATE FUNKCIONALNOSTI :)
+
+- Nakon pokretanja klijenta otvara se Chatbox prozor. Klikom na dugme za konektovanje otvara se prozor
+za logovanje na server. Potrebno je uneti hostname i port.
+- Kada se konekcija ostvarila, ostalim,vec  povezanim, klijentima stize obavestenje da je novi klijent aktivan.
+- Klijenti mogu medjusobno komunicirati.
+- Kada se neki od klijenata diskonektuje, ostalim konektovanim klijentima stize poruka da se jedan klijent diskonektovao (potrebno je ovo malo ispraviti)
+
+Prikaz komunikacije medju klijentima
+![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/8.png)
+
