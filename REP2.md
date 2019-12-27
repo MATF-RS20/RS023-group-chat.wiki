@@ -1,5 +1,5 @@
 - Napravljen je gui za logovanje na server na strani klijenta. Da bi se korisnik uspesno povezao sa serverom
-potrebno je da unese hostname i port,a zatim pritisne dugme "Connect". Klikom na dugme "Clear" brise se sadrzaj iz  oba polja (Ukoliko korisnik zeli ponovo da unese podatke u slucaju greske ili slicno..) 
+potrebno je da unese hostname i port,a zatim pritisne dugme "Connect". Klikom na dugme "Clear" brise se sadrzaj iz  oba polja (ukoliko korisnik zeli ponovo da unese podatke u slucaju greske ili slicno..) 
 
 - Napravljen gui za komunikaciju medju klijentima. Sastoji se od polja za pisanje i citanje poruka i dugmeta "Send"
 za prosledjivanje napisane poruke ostalim korisnicima.
