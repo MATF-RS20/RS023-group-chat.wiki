@@ -4,7 +4,7 @@ potrebno je da unese hostname i port,a zatim pritisne dugme "Connect". Klikom na
 - Napravljen gui za komunikaciju medju klijentima. Sastoji se od polja za pisanje i citanje poruka i dugmeta "Send"
 za prosledjivanje napisane poruke ostalim korisnicima.
 
--Trenutno nisu u funkciji
+- Jos uvek nisu u funkciji
 
 Prikaz aplikacija:
 
