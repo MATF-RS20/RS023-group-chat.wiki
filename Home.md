@@ -29,5 +29,5 @@ TERMINAL NA SERVERU KADA SE KLIJENT DISKONEKTUJE:
 
 
 PLAN ZA REP2:
-- omoguciti neku vrstu logovanja na server koriscenjem gui-a na strani klijenta...(mozda nickname,password,host,port)
+- Napraviti gui za logovanje na server na strani klijenta...(mozda nickname,password,host,port)
 - pravljenje gui-a za chat na strani klijenta(text-box gde moze da pise, dugmici za slanje,text-box gde mu stizu poruke u groupChat-u...)
