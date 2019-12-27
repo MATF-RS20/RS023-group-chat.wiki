@@ -6,7 +6,6 @@ za prosledjivanje napisane poruke ostalim korisnicima.
 
 - Jos uvek nisu u funkciji
 
-Prikaz aplikacija:
 
 ![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/6.png)
 
