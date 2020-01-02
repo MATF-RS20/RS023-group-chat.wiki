@@ -5,3 +5,9 @@
 
 Ostvaruje se konekcija na server:
 ![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/7.png)
+Kada se pritisne dugme Connect:
+![slika2](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/8.png)
+Komunikacija izmedju dva klijenta:
+![slika3](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/9.png)
+Komunikacija izmedju tri klijenta:
+![slika4](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/10.png)
