@@ -11,3 +11,8 @@ Komunikacija izmedju dva klijenta:
 ![slika3](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/9.png)
 Komunikacija izmedju tri klijenta:
 ![slika4](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/10.png)
+
+PLAN ZA REP4:
+-omoguciti da korisnik pravi accaunt
+-forma za pravljenje accaunta
+-omoguciti da radi gore navedeno
