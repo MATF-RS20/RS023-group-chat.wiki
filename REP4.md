@@ -2,7 +2,7 @@
 logovanju. Nickname moze biti uvek drugaciji, to je ime koje korisnik koristi u toku dopisivanja
 - Napravljen gui za pravljenje naloga tj. sign up-ovanje ukoliko korisnik jos uvek nema nalog
 - Kako bi korisnik uspesno napravio nalog potrebno je da unese zeljeno korisnicko ime i sifru
-- U slucaju da je korisnik sve ispravno uneo klikom na dugme "ok" pravi se novi nalog korisnika
+- U slucaju da je korisnik sve ispravno uneo klikom na dugme "ok" treba da se napravi novi nalog korisnika
 - U slucaju da se korisnik predomisli i ne zeli da napravi novi nalog, klikom na dugme "cancel" 
 vraca se na prozor za logovanje
 
