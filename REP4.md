@@ -1,5 +1,5 @@
 - U prozor za logovanje dodati su username,password i nickname koje korisnik treba da unese pri
-logovanju. Nickname moze biti uvek drugaciji, to je ime koje korisnik koristi u toku dopisivanja
+logovanju.
 - Napravljen gui za pravljenje naloga tj. sign up-ovanje ukoliko korisnik jos uvek nema nalog
 - Kako bi korisnik uspesno napravio nalog potrebno je da unese zeljeno korisnicko ime i sifru
 - U slucaju da je korisnik sve ispravno uneo klikom na dugme "ok" treba da se napravi novi nalog korisnika
