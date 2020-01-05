@@ -11,3 +11,15 @@ Prikaz prozora za logovanje
 
 Prikaz prozora za sign up-ovanje
 ![slika2](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/12.png)
+
+-Dodate su provere ispravnog logovanja i prijavljivanja korisnika
+-Kosrinik ne moze da napravi nalog sa username-om i nickname-om koji su vec zauzeti
+![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/12.png)
+-Korisnik ne moze ponovo da se uloguje ako je vec aktivan
+![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/13.png)
+-Korisnik ne moze da se uloguje ako koristi nepostojeci nalog (nepoznat username i password)
+![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/14.png)
+
+![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/15.png)
+
+![slika1](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/16.png)
