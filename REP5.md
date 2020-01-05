@@ -1,4 +1,4 @@
-- U prozor za dopisivanje ubacen je TextBox u kojem se ispisuju trenutni online useri
+- U prozor za dopisivanje ubacen je TextBox u kojem se ispisuju trenutni online korisnici
 - Svaki korisnik nakon ispravnog logovanja moze da vidi koji su korisnici trenutno online
 - Svakom online klijentu ispisuje se nickname klijenta koji se pridruzio (upravo ulogovao)
 
