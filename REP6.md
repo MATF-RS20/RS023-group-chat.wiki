@@ -14,3 +14,14 @@ Pokusaj pravljenja naloga sa neispravnom sifrom:
 
 Ispisuje se odgovarajuca greska:
 ![slika4](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/sifragreska.png)
+
+
+- Dodata je opcija brisanja naloga
+* Kako bi korisnik uspesno obrisao nalog potrebno je da unese ispravan username i password kao i da bude offline u tom trenutku
+* Korisnik ne moze da obrise nepostojeci nalog (nepoznat username i password)
+* Korisnik ne moze da obrise nalog ako je u tom trenutku aktivan (u ChatBox-u)
+
+![slika5](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/20.png)
+
+
+![slika6](https://github.com/MATF-RS20/RS023-group-chat/blob/master/images/21.png)
